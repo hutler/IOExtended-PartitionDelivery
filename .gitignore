@@ -1,0 +1,20 @@
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
+.beads/proxieddb/
+*.gate.lock*
+
+# Unreal Engine build products and local editor state
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+/Artifacts/
+/.vs/
+*.sln
+*.slnx
+/Build/Windows/FileOpenOrder/
+
+# Install the pinned IOExtended release in this project.
+/Plugins/IOExtended/

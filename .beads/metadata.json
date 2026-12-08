@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "IOExtended_PartitionDelivery",
+  "project_id": "53b2df7a-7a3a-4cfe-b327-0baa5d8d815c"
+}
